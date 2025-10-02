@@ -1,4 +1,4 @@
-<h1 align="center">🎆 VEDA 2K25 - Frontend</h1>
+<h1 align="center">🎆 VEDA 2K25 - Admin</h1>
 <h3 align="center">A Student Event Registration Website for Aditya University</h3>
  
 <p align="center">
